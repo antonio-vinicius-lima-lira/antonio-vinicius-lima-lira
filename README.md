@@ -8,14 +8,15 @@ Crio sites e sistemas web para pequenas empresas, escolas e profissionais, do la
 
 ## <img src="assets/marca.svg" alt="" height="24"> Projetos em destaque
 
-<a href="https://github.com/antonio-vinicius-lima-lira/secretaria-digital"><img src="assets/cartoes/secretaria.svg" alt="Secretaria Digital: Matrículas, turmas e documentos. Next.js, TypeScript, PostgreSQL." width="415"></a> <img src="assets/cartoes/smartwallet.svg" alt="SmartWallet: Finanças pessoais no celular. React Native, Django, PostgreSQL." width="415">
-<a href="https://github.com/antonio-vinicius-lima-lira/tema-wordpress-odonto-mare"><img src="assets/cartoes/odonto.svg" alt="Odonto Maré: Site para clínica odontológica. WordPress, PHP." width="415"></a> <a href="https://antonio-vinicius-lima-lira.github.io/fase-eletrica/"><img src="assets/cartoes/fase.svg" alt="Fase Elétrica: Catálogo com orçamento interativo. HTML, CSS, JavaScript." width="415"></a>
+<a href="https://secretaria-digital-six.vercel.app"><img src="assets/projetos/secretaria.svg" alt="Secretaria Digital: Matrículas, turmas e documentos. Next.js, TypeScript, PostgreSQL." width="415"></a> <img src="assets/projetos/smartwallet.svg" alt="SmartWallet: Finanças pessoais no celular. React Native, Django, PostgreSQL." width="415">
+<a href="https://sala-conectada.vercel.app"><img src="assets/projetos/sala.svg" alt="Sala Conectada: Chamada, notas e atividades. Next.js, TypeScript, PostgreSQL." width="415"></a> <a href="https://biblioteca-interativa-lilac.vercel.app"><img src="assets/projetos/biblioteca.svg" alt="Biblioteca Interativa: Acervo, reservas e quizzes. Next.js, React, PostgreSQL." width="415"></a>
+<a href="https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/antonio-vinicius-lima-lira/tema-wordpress-odonto-mare/main/blueprint.json"><img src="assets/projetos/odonto.svg" alt="Odonto Maré: Site para clínica odontológica. WordPress, PHP." width="415"></a> <a href="https://antonio-vinicius-lima-lira.github.io/fase-eletrica/"><img src="assets/projetos/fase.svg" alt="Fase Elétrica: Catálogo com orçamento interativo. HTML, CSS, JavaScript." width="415"></a>
+
+**Código:** [Secretaria Digital](https://github.com/antonio-vinicius-lima-lira/secretaria-digital) · [Sala Conectada](https://github.com/antonio-vinicius-lima-lira/sala-conectada) · [Biblioteca Interativa](https://github.com/antonio-vinicius-lima-lira/biblioteca-interativa) · [Odonto Maré](https://github.com/antonio-vinicius-lima-lira/tema-wordpress-odonto-mare) · [Fase Elétrica](https://github.com/antonio-vinicius-lima-lira/fase-eletrica)
 
 <details>
 <summary><b>Mais projetos</b></summary>
 
-- [Sala Conectada](https://github.com/antonio-vinicius-lima-lira/sala-conectada): chamada, atividades, notas e frequência, com Next.js e PostgreSQL
-- [Biblioteca Interativa](https://github.com/antonio-vinicius-lima-lira/biblioteca-interativa): acervo, reservas e quizzes, com Next.js e PostgreSQL
 - [Casa Cuxá](https://antonio-vinicius-lima-lira.github.io/casa-cuxa/): cardápio online com pedido pelo WhatsApp
 - [Escola Ipê Amarelo](https://antonio-vinicius-lima-lira.github.io/escola-ipe-amarelo/): site de escola com agendamento de visita
 - [Ribeira Advocacia](https://github.com/antonio-vinicius-lima-lira/tema-wordpress-ribeira-advocacia): tema WordPress para escritório de advocacia
