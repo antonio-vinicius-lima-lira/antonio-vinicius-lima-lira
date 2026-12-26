@@ -1,10 +1,10 @@
-<a href="https://antonio-vinicius-lima-lira.github.io/"><img src="assets/banner.svg" alt="Antônio Vinicius Lima Lira, desenvolvedor full stack. Maranhão, Brasil." width="100%"></a>
+<a href="https://antonio-vinicius-lima-lira.github.io/"><img src="assets/capa.svg" alt="Antônio Vinicius Lima Lira, desenvolvedor full stack. Maranhão, Brasil." width="100%"></a>
 
 ### Engenheiro da Computação e professor de tecnologia no IEMA.
 
 Crio sites e sistemas web para pequenas empresas, escolas e profissionais, do layout à publicação.
 
-<a href="https://antonio-vinicius-lima-lira.github.io/"><img src="assets/botoes/portfolio.svg" alt="Ver portfólio" height="38"></a> <a href="https://antonio-vinicius-lima-lira.github.io/curriculo/"><img src="assets/botoes/curriculo.svg" alt="Currículo" height="38"></a> <a href="https://www.linkedin.com/in/antonio-vinicius-lima-lira-7249ba1b1/"><img src="assets/botoes/linkedin.svg" alt="LinkedIn" height="38"></a> <a href="https://wa.me/5598970151375"><img src="assets/botoes/whatsapp.svg" alt="WhatsApp" height="38"></a> <a href="mailto:aizenban09@gmail.com"><img src="assets/botoes/email.svg" alt="E-mail" height="38"></a>
+<a href="https://antonio-vinicius-lima-lira.github.io/"><img src="assets/links/portfolio.svg" alt="Ver portfólio" height="38"></a> <a href="https://antonio-vinicius-lima-lira.github.io/curriculo/"><img src="assets/links/curriculo.svg" alt="Currículo" height="38"></a> <a href="https://www.linkedin.com/in/antonio-vinicius-lima-lira-7249ba1b1/"><img src="assets/links/linkedin.svg" alt="LinkedIn" height="38"></a> <a href="https://wa.me/5598970151375"><img src="assets/links/whatsapp.svg" alt="WhatsApp" height="38"></a> <a href="mailto:aizenban09@gmail.com"><img src="assets/links/email.svg" alt="E-mail" height="38"></a>
 
 ## <img src="assets/marca.svg" alt="" height="24"> Projetos em destaque
 
@@ -32,4 +32,4 @@ Crio sites e sistemas web para pequenas empresas, escolas e profissionais, do la
 
 ## <img src="assets/marca.svg" alt="" height="24"> Tecnologias
 
-<img src="assets/tecnologias.svg" alt="Front-end: React, Next.js, TypeScript, JavaScript, HTML, CSS. Mobile: React Native, Expo. Back-end: Python, Django, Flask, PHP. Dados: PostgreSQL, MySQL, SQLite. Sites e robótica: WordPress, Arduino, RFID, Git." width="100%">
+<img src="assets/stack.svg" alt="Front-end: React, Next.js, TypeScript, JavaScript, HTML, CSS. Mobile: React Native, Expo. Back-end: Python, Django, Flask, PHP. Dados: PostgreSQL, MySQL, SQLite. Sites e robótica: WordPress, Arduino, RFID, Git." width="100%">
