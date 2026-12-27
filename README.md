@@ -1,36 +1,75 @@
-<a href="https://antonio-vinicius-lima-lira.github.io/"><img src="assets/capa.svg" alt="Antônio Vinicius Lima Lira, desenvolvedor full stack. Maranhão, Brasil." width="100%"></a>
+![Antônio Vinicius Lima Lira — Desenvolvedor Full Stack no Maranhão](./assets/perfil.svg)
 
-### Engenheiro da Computação e professor de tecnologia no IEMA.
+<p align="center">
+  <a href="https://antonio-vinicius-lima-lira.github.io/"><strong>Ver portfólio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/antonio-vinicius-lima-lira-7249ba1b1/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:aizenban09@gmail.com">E-mail</a> &nbsp; · &nbsp;
+  <a href="https://wa.me/5598970151375">WhatsApp</a>
+</p>
 
-Crio sites e sistemas web para pequenas empresas, escolas e profissionais, do layout à publicação.
+Sou engenheiro da computação e desenvolvo **sistemas web para escolas e pequenos negócios**. No IEMA, ensino Robótica, Análise de Sistemas e Algoritmos no ensino técnico.
 
-<a href="https://antonio-vinicius-lima-lira.github.io/"><img src="assets/links/portfolio.svg" alt="Ver portfólio" height="38"></a> <a href="https://antonio-vinicius-lima-lira.github.io/curriculo/"><img src="assets/links/curriculo.svg" alt="Currículo" height="38"></a> <a href="https://www.linkedin.com/in/antonio-vinicius-lima-lira-7249ba1b1/"><img src="assets/links/linkedin.svg" alt="LinkedIn" height="38"></a> <a href="https://wa.me/5598970151375"><img src="assets/links/whatsapp.svg" alt="WhatsApp" height="38"></a> <a href="mailto:aizenban09@gmail.com"><img src="assets/links/email.svg" alt="E-mail" height="38"></a>
+## Projetos em destaque
 
-## <img src="assets/marca.svg" alt="" height="24"> Projetos em destaque
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://secretaria-digital-six.vercel.app"><img src="assets/projetos/secretaria.svg" alt="Secretaria Digital: Matrículas, turmas e documentos. Next.js, TypeScript, PostgreSQL." width="415"></a> <a href="https://antonio-vinicius-lima-lira.github.io/smartwallet/"><img src="assets/projetos/smartwallet-projeto.svg" alt="SmartWallet: Finanças pessoais no celular. React Native, Django, PostgreSQL." width="415"></a>
-<a href="https://sala-conectada.vercel.app"><img src="assets/projetos/sala.svg" alt="Sala Conectada: Chamada, notas e atividades. Next.js, TypeScript, PostgreSQL." width="415"></a> <a href="https://biblioteca-interativa-lilac.vercel.app"><img src="assets/projetos/biblioteca.svg" alt="Biblioteca Interativa: Acervo, reservas e quizzes. Next.js, React, PostgreSQL." width="415"></a>
-<a href="https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/antonio-vinicius-lima-lira/tema-wordpress-odonto-mare/main/blueprint.json"><img src="assets/projetos/odonto.svg" alt="Odonto Maré: Site para clínica odontológica. WordPress, PHP." width="415"></a> <a href="https://antonio-vinicius-lima-lira.github.io/fase-eletrica/"><img src="assets/projetos/fase.svg" alt="Fase Elétrica: Catálogo com orçamento interativo. HTML, CSS, JavaScript." width="415"></a>
+### [Secretaria Digital](https://github.com/antonio-vinicius-lima-lira/secretaria-digital)
 
-**Código:** [Secretaria Digital](https://github.com/antonio-vinicius-lima-lira/secretaria-digital) · [Sala Conectada](https://github.com/antonio-vinicius-lima-lira/sala-conectada) · [Biblioteca Interativa](https://github.com/antonio-vinicius-lima-lira/biblioteca-interativa) · [Odonto Maré](https://github.com/antonio-vinicius-lima-lira/tema-wordpress-odonto-mare) · [Fase Elétrica](https://github.com/antonio-vinicius-lima-lira/fase-eletrica)
+A equipe escolar acompanha vagas, faz matrículas e atende pedidos de documentos. Alunos consultam o andamento por protocolo.
 
-<details>
-<summary><b>Mais projetos</b></summary>
+`Next.js` `TypeScript` `PostgreSQL`
 
-- [Casa Cuxá](https://antonio-vinicius-lima-lira.github.io/casa-cuxa/): cardápio online com pedido pelo WhatsApp
-- [Escola Ipê Amarelo](https://antonio-vinicius-lima-lira.github.io/escola-ipe-amarelo/): site de escola com agendamento de visita
-- [Ribeira Advocacia](https://github.com/antonio-vinicius-lima-lira/tema-wordpress-ribeira-advocacia): tema WordPress para escritório de advocacia
-- [Restaurantes por perto](https://github.com/antonio-vinicius-lima-lira/restaurante-tcc): meu TCC, com React, Redux e Google Maps
-- [Currículo dinâmico](https://github.com/antonio-vinicius-lima-lira/curriculo): API em Flask e filtros em React
+[Ver painel](https://github.com/antonio-vinicius-lima-lira/secretaria-digital/blob/main/docs/tela.png) · [Código](https://github.com/antonio-vinicius-lima-lira/secretaria-digital)
 
-</details>
+</td>
+<td width="50%" valign="top">
 
-## <img src="assets/marca.svg" alt="" height="24"> No laboratório do IEMA
+### [Fase Elétrica](https://antonio-vinicius-lima-lira.github.io/fase-eletrica/)
 
-- **Chamada digital** (em desenvolvimento): o Arduino lê cartões RFID e o Python registra a presença
-- **Irrigação automática** (protótipo): a umidade do solo aciona a bomba e a válvula
-- **Planejamento com IA** (protótipo): gera planos de aula, provas e exercícios para os professores
+O cliente explora um quadro de disjuntores interativo e solicita um orçamento de materiais elétricos.
 
-## <img src="assets/marca.svg" alt="" height="24"> Tecnologias
+`HTML` `CSS` `JavaScript`
 
-<img src="assets/stack.svg" alt="Front-end: React, Next.js, TypeScript, JavaScript, HTML, CSS. Mobile: React Native, Expo. Back-end: Python, Django, Flask, PHP. Dados: PostgreSQL, MySQL, SQLite. Sites e robótica: WordPress, Arduino, RFID, Git." width="100%">
+[Abrir site](https://antonio-vinicius-lima-lira.github.io/fase-eletrica/) · [Código](https://github.com/antonio-vinicius-lima-lira/fase-eletrica)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [Odonto Maré](https://github.com/antonio-vinicius-lima-lira/tema-wordpress-odonto-mare)
+
+Tema para clínicas odontológicas. A equipe atualiza tratamentos, horários e convênios pelo editor de blocos.
+
+`WordPress` `PHP` `theme.json`
+
+[Ver demonstração](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/antonio-vinicius-lima-lira/tema-wordpress-odonto-mare/main/blueprint.json) · [Código](https://github.com/antonio-vinicius-lima-lira/tema-wordpress-odonto-mare)
+
+</td>
+<td valign="top">
+
+### [Restaurantes por perto](https://github.com/antonio-vinicius-lima-lira/restaurante-tcc)
+
+No meu TCC de Engenharia da Computação, desenvolvi uma busca de restaurantes pelo mapa.
+
+`React` `Redux` `Google Maps`
+
+[Conhecer o projeto](https://github.com/antonio-vinicius-lima-lira/restaurante-tcc)
+
+</td>
+</tr>
+</table>
+
+### Outros projetos
+
+- [Escola Ipê Amarelo](https://antonio-vinicius-lima-lira.github.io/escola-ipe-amarelo/) — as famílias encontram a turma pela idade da criança e agendam uma visita.
+- [Casa Cuxá](https://antonio-vinicius-lima-lira.github.io/casa-cuxa/) — o cliente monta o pedido no cardápio e envia pelo WhatsApp.
+- [Ribeira Advocacia](https://github.com/antonio-vinicius-lima-lira/tema-wordpress-ribeira-advocacia) — tema WordPress para escritórios de advocacia.
+
+### Tecnologias que uso
+
+**Interfaces** · HTML, CSS, JavaScript, TypeScript, React e Next.js  
+**Back-end e dados** · Node.js, PHP, PostgreSQL e MySQL  
+**Sites e publicação** · WordPress, Git e GitHub Pages
